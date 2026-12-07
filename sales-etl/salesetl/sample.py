@@ -1,4 +1,4 @@
-"""Pembuat data mentah tiruan, sengaja dikotori supaya tahap cleaning ada kerjanya."""
+"""MEMBUAT DATA DUMMY"""
 import random
 from datetime import date, timedelta
 from pathlib import Path
