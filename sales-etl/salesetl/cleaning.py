@@ -8,10 +8,9 @@ class SchemaError(ValueError):
 
 
 def clean(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Bersihkan satu batch data mentah.
-
-    Mengembalikan (bersih, ditolak). Baris yang ditolak diberi kolom `alasan`
-    supaya bisa diperiksa, bukan hilang begitu saja.
+    """BersiHIN satu batch data mentah.
+    Mengembalikan (bersih, ditolak). Baris yang ditolak diberi kolom alasan
+    supaya bisa diperiksa
     """
     kurang = [c for c in REQUIRED if c not in df.columns]
     if kurang:
